@@ -8,7 +8,7 @@
     <teiHeader>
         <fileDesc>
             <titleStmt>
-                <title>Boston, Museum of Fine Arts, bronze</title>
+                <title>Boston, Museum of Fine Arts, bronze of Buddha</title>
                 <respStmt>
                     <resp key="creator">author of digital edition</resp>
                     <persName ref="part:emfr">
@@ -28,7 +28,7 @@
                 <msDesc>
                     <msIdentifier><repository>as per external metadata</repository></msIdentifier>
                     <msContents>
-                        <summary>Citation inscription (<foreign>ye dharmā</foreign> Buddhist creed) engraved on the underside of an about 10th-century Buddha bronze possibly found in Melayur Tamil Nadu (acc. no. <ref target="https://collections.mfa.org/objects/22381/throne-back-for-seated-buddha-mfa-19703">MFA 1970.3</ref>).</summary>
+                        <summary>Citation inscription (<foreign>ye dharmā</foreign> Buddhist creed) engraved on the underside of a circa-10th-century Buddha bronze possibly found in Melayur Tamil Nadu. Kept in Boston Museum of Fine Arts (acc. no. <ref target="https://collections.mfa.org/objects/22381/throne-back-for-seated-buddha-mfa-19703">MFA 1970.3</ref>).</summary>
                     </msContents>
                     <physDesc>
                         <handDesc>
