@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://raw.githubusercontent.com/erc-dharma/project-documentation/master/schema/latest/DHARMA_Schema.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="https://raw.githubusercontent.com/erc-dharma/project-documentation/master/schema/latest/DHARMA_Schema.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<?xml-model href="https://raw.githubusercontent.com/erc-dharma/project-documentation/master/schema/latest/DHARMA_SQF.sch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<?xml-model href="https://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="https://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="eng">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title>Boston, Museum of Fine Arts, bronze</title>
+                <respStmt>
+                    <resp key="creator">author of digital edition</resp>
+                    <persName ref="part:emfr">
+                        <forename>Emmanuel</forename>
+                        <surname>Francis</surname>
+                    </persName>
+                </respStmt>                
+                <funder>European Research Council (ERC), grant agreement no 809994</funder></titleStmt>
+            <publicationStmt>
+                <authority><ref target="https://dharmalekha.info">DHARMA</ref></authority>
+                <pubPlace>Paris</pubPlace>
+                <idno type="filename">DHARMA_INSTamilNadu00181.xml</idno>
+                <availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence></availability>
+                <date from="2019" to="2026">2019-2026</date>
+            </publicationStmt>
+            <sourceDesc>
+                <msDesc>
+                    <msIdentifier><repository>as per external metadata</repository></msIdentifier>
+                    <msContents>
+                        <summary>Citation inscription (<foreign>ye dharmā</foreign> Buddhist creed) engraved on the underside of an about 10th-century Buddha bronze possibly found in Melayur Tamil Nadu (acc. no. <ref target="https://collections.mfa.org/objects/22381/throne-back-for-seated-buddha-mfa-19703">MFA 1970.3</ref>).</summary>
+                    </msContents>
+                    <physDesc>
+                        <handDesc>
+                            <p/>
+                        </handDesc>
+                    </physDesc>
+                </msDesc>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+            <p>Encoded in TEI/EpiDoc according to the <ref target="https://hal.science/halshs-02888186">DHARMA Encoding Guide for Documentary Editions, version 2</ref></p>
+        </encodingDesc>
+        <revisionDesc>
+            <change who="part:emfr" when="2026-12-23">Creation of the file</change>
+        </revisionDesc>
+    </teiHeader>
+    <text xml:space="preserve">
+        
+        <body>
+            
+            <div type="edition" xml:lang="san-Latn" rendition="class:siddhamātr̥kā maturity:undetermined">
+                
+                
+                <lg met="āryā" n="1">
+                    
+                    <l n="ab">
+                        <lb n="1"/><g ref="sym:spiral" type="symbol">*</g>
+                        ye dharmmā hetu-prabhavā hetun teṣān tathāgato hy avada<unclear reason="eccentric_ductus">t</unclear></l>
+                    <l n="cd">teṣāñ ca                            
+                        <lb n="2"/>yo nir<unclear>o</unclear>dha<surplus>ḥ</surplus> Evaṁvādī mahāśramanaḥ                
+                        <g ref="sym:doubleBar" type="symbol">*</g> <g ref="sym:spiral" type="symbol">*</g>
+                    </l>
+                </lg>                
+                
+            </div>
+            
+            <div type="apparatus">
+                <listApp>
+                    
+                    <app loc="1, 2">
+                        <lem><g ref="sym:spiral" type="symbol">*</g></lem>
+                        <rdg source="bib:Fontein1980_01">oṁ</rdg>
+                    </app>
+                    
+                    <app loc="1">
+                        <lem>teṣān</lem>
+                        <rdg source="bib:Fontein1980_01">tesa(ṁ)</rdg>
+                    </app>
+                    
+                    <app loc="2">
+                        <lem>nir<unclear>o</unclear>dha<surplus>ḥ</surplus></lem>
+                        <rdg source="bib:Fontein1980_01">ni<unclear>ro</unclear>dha</rdg>
+                    </app>
+                    
+                    <app loc="2">
+                        <lem>Evaṁ</lem>
+                        <rdg source="bib:Fontein1980_01">Evāṁ</rdg>
+                    </app>
+                    
+                    <app loc="2">
+                        <lem>mahāśramanaḥ <g ref="sym:doubleBar" type="symbol">*</g></lem>
+                        <rdg source="bib:Fontein1980_01">mahāśramana</rdg>
+                    </app>
+                    
+                </listApp>
+            </div>
+            
+            <div type="translation" source="bib:Fontein1980_01">
+                <p>Of all phenomena springing from a cause the Tathāgata <supplied reason="explanation">Buddha</supplied> has told the cause and their cessation. Thus spoke the Great Mendicant.</p>
+            </div>
+            
+            <div type="commentary">
+                
+            </div>
+            
+            <div type="bibliography">
+                
+                <p>This edition by Emmanuel Francis, based on <bibl><ptr target="bib:Fontein1980_01"/></bibl> (p. 12) and figure 8 therein.</p>
+                
+                <listBibl type="primary">
+                    
+                    <bibl>
+                        <ptr target="bib:Fontein1980_01"/>
+                    </bibl>
+                    
+                </listBibl>	
+                
+                
+                
+            </div>
+        </body>
+    </text>
+</TEI>
