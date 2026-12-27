@@ -9,7 +9,7 @@
     <teiHeader>
         <fileDesc>
             <titleStmt>
-                <title>Kollūr land-measuring rod</title>
+                <title>Kollūr, land-measuring rod</title>
                 <respStmt>
                     <resp key="creator">author of digital edition</resp>
                     <persName ref="part:emfr">
@@ -29,7 +29,7 @@
                 <msDesc>
                     <msIdentifier><repository>as per external metadata</repository></msIdentifier>
                     <msContents>
-                        <summary>Stone inscription stating that the distance of approximately 16 feet between two vertical stokes also inscribed is the lenght of a land-measuring rod.</summary>
+                        <summary>On the rock named Rāmar or Rāṭrām. States that the distance of approximately 16 feet between two vertical stokes also inscribed is the length of a land-measuring rod.</summary>
                     </msContents>
                     <physDesc>
                         <handDesc>
@@ -71,7 +71,7 @@
             <div type="translation" resp="part:emfr">
                 
                 <p n="1">
-                    Rod for measuring of land.
+                    Land-measuring rod.
                 </p>
                 
             </div>
@@ -82,11 +82,11 @@
             
             <div type="bibliography">
                 
-                <!--<p>Reported in <bibl><ptr target="bib:ARIE..."/></bibl> (ARIE/...).</p>-->
+                <p>Reported in <bibl><ptr target="bib:ARIE1934-1935"/></bibl> (ARIE/1934-1935/B/1934-1935/206).</p>
                 
                 <p>Edited in <bibl><ptr target="bib:Marxiyakanti2023_01"/></bibl>.</p>
                 
-                <p>This digital edition by Emmanuel Francis, based on <bibl><ptr target="bib:Marxiyakanti2023_01"/></bibl>.</p>
+                <p>This digital edition by Emmanuel Francis, based <bibl><ptr target="bib:Marxiyakanti2023_01"/></bibl>.</p>
                 
                 <listBibl type="primary">        
                     
@@ -96,6 +96,15 @@
                         <citedRange unit="item">870/1922</citedRange>
                     </bibl>
                     
+                </listBibl>
+                
+                <listBibl type="secondary">
+                    <bibl n="ARIE">
+                        <ptr target="bib:ARIE1934-1935"/>
+                        <citedRange unit="page">27</citedRange>
+                        <citedRange unit="appendix">B/1934-1935</citedRange>
+                        <citedRange unit="item">206</citedRange>                        
+                    </bibl> 
                 </listBibl>
                 
             </div>
